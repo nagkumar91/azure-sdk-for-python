@@ -1,0 +1,8 @@
+include *.md
+include LICENSE
+include type/union/discriminated/extends/py.typed
+recursive-include tests *.py
+recursive-include samples *.py *.md
+include type/__init__.py
+include type/union/__init__.py
+include type/union/discriminated/__init__.py

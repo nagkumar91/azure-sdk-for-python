@@ -1,0 +1,27 @@
+{
+    "CrossLanguagePackageId": "Type.Union.Discriminated.Extends",
+    "CrossLanguageDefinitionId": {
+        "type.union.discriminated.extends.explicitdiscriminator.models.PetBase": "Type.Union.Discriminated.Extends.ExplicitDiscriminator.PetBase",
+        "type.union.discriminated.extends.explicitdiscriminator.models.Mammal": "Type.Union.Discriminated.Extends.ExplicitDiscriminator.Mammal",
+        "type.union.discriminated.extends.explicitdiscriminator.models.Cat": "Type.Union.Discriminated.Extends.ExplicitDiscriminator.Cat",
+        "type.union.discriminated.extends.injecteddiscriminator.models.PetBase": "Type.Union.Discriminated.Extends.InjectedDiscriminator.PetBase",
+        "type.union.discriminated.extends.injecteddiscriminator.models.Cat": "Type.Union.Discriminated.Extends.InjectedDiscriminator.Cat",
+        "type.union.discriminated.extends.customdiscriminator.models.PetBase": "Type.Union.Discriminated.Extends.CustomDiscriminator.PetBase",
+        "type.union.discriminated.extends.customdiscriminator.models.Cat": "Type.Union.Discriminated.Extends.CustomDiscriminator.Cat",
+        "type.union.discriminated.extends.enumdiscriminator.models.PetBase": "Type.Union.Discriminated.Extends.EnumDiscriminator.PetBase",
+        "type.union.discriminated.extends.enumdiscriminator.models.Cat": "Type.Union.Discriminated.Extends.EnumDiscriminator.Cat",
+        "type.union.discriminated.extends.recursive.models.PetBase": "Type.Union.Discriminated.Extends.Recursive.PetBase",
+        "type.union.discriminated.extends.recursive.models.Cat": "Type.Union.Discriminated.Extends.Recursive.Cat",
+        "type.union.discriminated.extends.explicitdiscriminator.models.Dog": "Type.Union.Discriminated.Extends.ExplicitDiscriminator.Dog",
+        "type.union.discriminated.extends.injecteddiscriminator.models.Dog": "Type.Union.Discriminated.Extends.InjectedDiscriminator.Dog",
+        "type.union.discriminated.extends.customdiscriminator.models.Dog": "Type.Union.Discriminated.Extends.CustomDiscriminator.Dog",
+        "type.union.discriminated.extends.enumdiscriminator.models.Dog": "Type.Union.Discriminated.Extends.EnumDiscriminator.Dog",
+        "type.union.discriminated.extends.recursive.models.Dog": "Type.Union.Discriminated.Extends.Recursive.Dog",
+        "type.union.discriminated.extends.models.PetKind": "Type.Union.Discriminated.Extends.EnumDiscriminator.PetKind",
+        "type.union.discriminated.extends.operations.RecursiveOperations.get": "Type.Union.Discriminated.Extends.Recursive.get",
+        "type.union.discriminated.extends.aio.operations.RecursiveOperations.get": "Type.Union.Discriminated.Extends.Recursive.get",
+        "type.union.discriminated.extends.operations.RecursiveOperations.put": "Type.Union.Discriminated.Extends.Recursive.put",
+        "type.union.discriminated.extends.aio.operations.RecursiveOperations.put": "Type.Union.Discriminated.Extends.Recursive.put"
+    },
+    "CrossLanguageVersion": "7fa9130896b4"
+}
