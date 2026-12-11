@@ -1,0 +1,20 @@
+{
+  "apiVersion": "2023-12-01-preview",
+  "apiVersions": {
+    "Azure.ResourceManager.Resources": "2023-12-01-preview"
+  },
+  "resourceProviders": [
+    {
+      "apiVersion": "2023-12-01-preview",
+      "providerNamespace": "Azure.ResourceManager.Resources",
+      "resourceTypes": [
+        "extensionsResources",
+        "locations",
+        "locations/locationResources",
+        "singletonTrackedResources",
+        "topLevelTrackedResources",
+        "topLevelTrackedResources/nestedProxyResources"
+      ]
+    }
+  ]
+}

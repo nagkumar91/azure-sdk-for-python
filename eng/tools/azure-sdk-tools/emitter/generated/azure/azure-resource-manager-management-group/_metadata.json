@@ -1,0 +1,15 @@
+{
+  "apiVersion": "2023-12-01-preview",
+  "apiVersions": {
+    "Azure.ResourceManager.ManagementGroup": "2023-12-01-preview"
+  },
+  "resourceProviders": [
+    {
+      "apiVersion": "2023-12-01-preview",
+      "providerNamespace": "Microsoft.ManagementGroupChild",
+      "resourceTypes": [
+        "managementGroupChildResources"
+      ]
+    }
+  ]
+}

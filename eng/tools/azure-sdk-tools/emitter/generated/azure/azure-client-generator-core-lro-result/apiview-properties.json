@@ -1,0 +1,32 @@
+{
+    "CrossLanguagePackageId": "_Specs_.Azure.ClientGenerator.Core.Lro.Result",
+    "CrossLanguageDefinitionId": {
+        "specs.azure.clientgenerator.core.lro.result.models.Job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.Job",
+        "specs.azure.clientgenerator.core.lro.result.models.JobResult": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.JobResult",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.get_default_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getDefaultJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.get_default_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getDefaultJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.poll_default_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollDefaultJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.poll_default_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollDefaultJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.begin_create_default": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createDefault",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.begin_create_default": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createDefault",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.get_client_result_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getClientResultJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.get_client_result_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getClientResultJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.poll_client_result_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollClientResultJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.poll_client_result_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollClientResultJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.begin_create_with_client_lro_result": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createWithClientLroResult",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.begin_create_with_client_lro_result": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createWithClientLroResult",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.get_default_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getDefaultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.get_default_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getDefaultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.poll_default_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollDefaultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.poll_default_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollDefaultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.begin_create_default_failure": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createDefaultFailure",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.begin_create_default_failure": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createDefaultFailure",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.get_client_result_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getClientResultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.get_client_result_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.getClientResultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.poll_client_result_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollClientResultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.poll_client_result_failure_job": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.pollClientResultFailureJob",
+        "specs.azure.clientgenerator.core.lro.result.ResultClient.begin_create_client_result_failure": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createClientResultFailure",
+        "specs.azure.clientgenerator.core.lro.result.aio.ResultClient.begin_create_client_result_failure": "_Specs_.Azure.ClientGenerator.Core.Lro.Result.createClientResultFailure"
+    },
+    "CrossLanguageVersion": "c326b6ec474a"
+}

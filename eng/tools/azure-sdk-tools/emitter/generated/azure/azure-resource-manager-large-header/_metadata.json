@@ -1,0 +1,13 @@
+{
+  "apiVersion": "2023-12-01-preview",
+  "apiVersions": {
+    "Azure.ResourceManager.LargeHeader": "2023-12-01-preview"
+  },
+  "resourceProviders": [
+    {
+      "apiVersion": "2023-12-01-preview",
+      "providerNamespace": "Azure.ResourceManager.LargeHeader",
+      "resourceTypes": []
+    }
+  ]
+}

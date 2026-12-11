@@ -1,0 +1,22 @@
+{
+  "apiVersions": {
+    "Azure.ResourceManager.MultiService.Compute": "2025-04-01",
+    "Azure.ResourceManager.MultiService.ComputeDisk": "2025-01-02"
+  },
+  "resourceProviders": [
+    {
+      "apiVersion": "2025-01-02",
+      "providerNamespace": "Microsoft.Compute",
+      "resourceTypes": [
+        "disks"
+      ]
+    },
+    {
+      "apiVersion": "2025-04-01",
+      "providerNamespace": "Microsoft.Compute",
+      "resourceTypes": [
+        "virtualMachines"
+      ]
+    }
+  ]
+}

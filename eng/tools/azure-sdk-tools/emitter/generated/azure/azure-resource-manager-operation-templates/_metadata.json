@@ -1,0 +1,19 @@
+{
+  "apiVersion": "2023-12-01-preview",
+  "apiVersions": {
+    "Azure.ResourceManager.OperationTemplates": "2023-12-01-preview"
+  },
+  "resourceProviders": [
+    {
+      "apiVersion": "2023-12-01-preview",
+      "providerNamespace": "Azure.ResourceManager.OperationTemplates",
+      "resourceTypes": [
+        "configurations",
+        "costReports",
+        "monitors",
+        "orders",
+        "widgets"
+      ]
+    }
+  ]
+}

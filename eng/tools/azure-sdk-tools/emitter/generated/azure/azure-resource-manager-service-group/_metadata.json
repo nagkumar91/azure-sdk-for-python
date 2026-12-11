@@ -1,0 +1,15 @@
+{
+  "apiVersion": "2023-12-01-preview",
+  "apiVersions": {
+    "Azure.ResourceManager.ServiceGroupExtension": "2023-12-01-preview"
+  },
+  "resourceProviders": [
+    {
+      "apiVersion": "2023-12-01-preview",
+      "providerNamespace": "Microsoft.ServiceGroupExtension",
+      "resourceTypes": [
+        "serviceGroupExtensionResources"
+      ]
+    }
+  ]
+}
